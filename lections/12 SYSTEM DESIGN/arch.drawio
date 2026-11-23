@@ -1,0 +1,236 @@
+<mxfile host="65bd71144e">
+    <diagram id="HFyz7W0NQZSc2uQ8pMx1" name="Page-1">
+        <mxGraphModel dx="1385" dy="313" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-4" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#FFF29C;" value="OrderDomain" vertex="1">
+                    <mxGeometry height="280" width="330" x="100" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-32" edge="1" parent="OAaRwEl1Be_0REwbDnRN-4" source="OAaRwEl1Be_0REwbDnRN-2" style="edgeStyle=none;html=1;" target="OAaRwEl1Be_0REwbDnRN-31">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-2" parent="OAaRwEl1Be_0REwbDnRN-4" style="rounded=0;whiteSpace=wrap;html=1;" value="OrderAPI" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-31" parent="OAaRwEl1Be_0REwbDnRN-4" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;rotation=-90;" value="order" vertex="1">
+                    <mxGeometry height="130" width="60" x="50" y="155" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-34" edge="1" parent="OAaRwEl1Be_0REwbDnRN-4" source="OAaRwEl1Be_0REwbDnRN-33" style="edgeStyle=none;html=1;" target="OAaRwEl1Be_0REwbDnRN-31">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-33" parent="OAaRwEl1Be_0REwbDnRN-4" style="rounded=0;whiteSpace=wrap;html=1;" value="OrderProcessor" vertex="1">
+                    <mxGeometry height="60" width="120" x="200" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-35" parent="OAaRwEl1Be_0REwbDnRN-4" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="order_event" vertex="1">
+                    <mxGeometry height="80" width="90" x="215" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-36" edge="1" parent="OAaRwEl1Be_0REwbDnRN-4" source="OAaRwEl1Be_0REwbDnRN-33" style="edgeStyle=none;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="OAaRwEl1Be_0REwbDnRN-35">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-5" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="PaymentDomain" vertex="1">
+                    <mxGeometry height="280" width="170" x="860" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-3" parent="OAaRwEl1Be_0REwbDnRN-5" style="rounded=0;whiteSpace=wrap;html=1;" value="PaymentService" vertex="1">
+                    <mxGeometry height="60" width="120" x="30" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-8" parent="OAaRwEl1Be_0REwbDnRN-5" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="" vertex="1">
+                    <mxGeometry height="80" width="60" x="60" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-9" edge="1" parent="OAaRwEl1Be_0REwbDnRN-5" source="OAaRwEl1Be_0REwbDnRN-3" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="OAaRwEl1Be_0REwbDnRN-8">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-11" edge="1" parent="1" source="OAaRwEl1Be_0REwbDnRN-10" style="edgeStyle=none;html=1;" target="OAaRwEl1Be_0REwbDnRN-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-49" connectable="0" parent="OAaRwEl1Be_0REwbDnRN-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="POST /order&lt;div&gt;-H &#39;X-Id-Token&#39;&lt;/div&gt;&lt;div&gt;{&quot;bucketId&quot;: ...,&lt;/div&gt;&lt;div&gt;&quot;addressId&quot;: ...,&lt;/div&gt;&lt;div&gt;&quot;deliveryAt&quot;: ...}&lt;/div&gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.2552" y="3" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-10" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.mobile_client;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="78" width="41" x="-190" y="391" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="- Оркестровка&lt;div&gt;- Хореография&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="30" width="185" x="-110" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-18" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="DeliveryDomain" vertex="1">
+                    <mxGeometry height="280" width="170" x="860" y="680" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-19" parent="OAaRwEl1Be_0REwbDnRN-18" style="rounded=0;whiteSpace=wrap;html=1;" value="DeliveryService" vertex="1">
+                    <mxGeometry height="60" width="120" x="30" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-20" parent="OAaRwEl1Be_0REwbDnRN-18" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="" vertex="1">
+                    <mxGeometry height="80" width="60" x="60" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-21" edge="1" parent="OAaRwEl1Be_0REwbDnRN-18" source="OAaRwEl1Be_0REwbDnRN-19" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="OAaRwEl1Be_0REwbDnRN-20">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-22" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="ShopDomain" vertex="1">
+                    <mxGeometry height="280" width="185" x="245" y="680" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-23" parent="OAaRwEl1Be_0REwbDnRN-22" style="rounded=0;whiteSpace=wrap;html=1;" value="ShopService" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-24" parent="OAaRwEl1Be_0REwbDnRN-22" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="" vertex="1">
+                    <mxGeometry height="80" width="60" x="50" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-25" edge="1" parent="OAaRwEl1Be_0REwbDnRN-22" source="OAaRwEl1Be_0REwbDnRN-23" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="OAaRwEl1Be_0REwbDnRN-24">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-37" edge="1" parent="1" source="OAaRwEl1Be_0REwbDnRN-33" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="OAaRwEl1Be_0REwbDnRN-3">
+                    <mxGeometry relative="1" x="0.1623" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="590" y="580"/>
+                            <mxPoint x="590" y="430"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-39" edge="1" parent="1" source="OAaRwEl1Be_0REwbDnRN-33" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="OAaRwEl1Be_0REwbDnRN-19">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="680" y="580"/>
+                            <mxPoint x="680" y="750"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-40" edge="1" parent="1" source="OAaRwEl1Be_0REwbDnRN-33" style="edgeStyle=none;html=1;" target="OAaRwEl1Be_0REwbDnRN-23">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="540" y="580"/>
+                            <mxPoint x="540" y="750"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-41" edge="1" parent="1" source="OAaRwEl1Be_0REwbDnRN-23" style="edgeStyle=none;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="OAaRwEl1Be_0REwbDnRN-2">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="260" y="750"/>
+                            <mxPoint x="260" y="430"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="create table payment_event(&lt;div&gt;id uuid pk&lt;/div&gt;&lt;div&gt;order_id uuid&amp;nbsp;&lt;/div&gt;&lt;div&gt;user_id uuid&lt;/div&gt;&lt;div&gt;created_at time&lt;/div&gt;&lt;div&gt;event_type text&amp;nbsp;&lt;/div&gt;&lt;div&gt;event_payload JSONB&lt;/div&gt;&lt;div&gt;)&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="130" width="250" x="235" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-13" parent="1" style="shape=message;html=1;html=1;outlineConnect=0;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="40" width="60" x="1090" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1.&amp;nbsp;&lt;div&gt;type=CREATE&lt;/div&gt;&lt;div&gt;payload={&quot;addressId&quot;: ..., &quot;userId&quot;: ...}&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="150" x="470" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2.&amp;nbsp;&lt;div&gt;type=PAYMENT_COMPLETED&lt;/div&gt;&lt;div&gt;payload={&quot;paymentId&quot;: X}&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="150" x="650" y="205" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="3.&amp;nbsp;&lt;div&gt;type=SHOP_REQUESTED&lt;/div&gt;&lt;div&gt;payload={&quot;shopRequestID&quot;: X}&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="185" x="810" y="205" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-50" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(8, 8, 8); font-family: -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe WPC&amp;quot;, &amp;quot;Segoe UI&amp;quot;, system-ui, Ubuntu, &amp;quot;Droid Sans&amp;quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Необходимо разработать сервис, который принимает длинный URL, генерирует короткую ссылку и перенаправляет пользователей на оригинальный адрес.&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(8, 8, 8); font-family: -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe WPC&amp;quot;, &amp;quot;Segoe UI&amp;quot;, system-ui, Ubuntu, &amp;quot;Droid Sans&amp;quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(8, 8, 8); font-family: -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe WPC&amp;quot;, &amp;quot;Segoe UI&amp;quot;, system-ui, Ubuntu, &amp;quot;Droid Sans&amp;quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;&lt;span style=&quot;color: rgb(8, 8, 8);&quot;&gt;Например:&amp;nbsp;&lt;/span&gt;&lt;code style=&quot;font-family: &amp;quot;JetBrains Mono&amp;quot;, &amp;quot;Cascadia Code&amp;quot;, &amp;quot;Fira Code&amp;quot;, Consolas, monospace; color: rgb(163, 21, 21); background-color: rgba(0, 0, 0, 0.1); line-height: 1.357em;&quot;&gt;https://example.com/very/long/path&lt;/code&gt;&lt;span style=&quot;color: rgb(8, 8, 8);&quot;&gt;&amp;nbsp;→&amp;nbsp;&lt;/span&gt;&lt;code style=&quot;font-family: &amp;quot;JetBrains Mono&amp;quot;, &amp;quot;Cascadia Code&amp;quot;, &amp;quot;Fira Code&amp;quot;, Consolas, monospace; color: rgb(163, 21, 21); background-color: rgba(0, 0, 0, 0.1); line-height: 1.357em;&quot;&gt;https://sho.rt/aB3xYz1&lt;/code&gt;&lt;span style=&quot;color: rgb(8, 8, 8);&quot;&gt;.&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="210" width="570" x="-310" y="1420" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;h3 class=&quot;code-line&quot; dir=&quot;auto&quot; id=&quot;%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&quot; style=&quot;margin-top: 24px; margin-bottom: 16px; line-height: 1.25; font-size: 1.25em; position: relative; color: rgb(8, 8, 8); font-family: -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe WPC&amp;quot;, &amp;quot;Segoe UI&amp;quot;, system-ui, Ubuntu, &amp;quot;Droid Sans&amp;quot;, sans-serif; text-align: start;&quot;&gt;Функциональные требования&lt;/h3&gt;&lt;ul class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;margin-top: 0px; margin-bottom: 0.7em; position: relative; color: rgb(8, 8, 8); font-family: -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe WPC&amp;quot;, &amp;quot;Segoe UI&amp;quot;, system-ui, Ubuntu, &amp;quot;Droid Sans&amp;quot;, sans-serif; font-size: 14px; text-align: start;&quot;&gt;&lt;li class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;Создание короткой ссылки по HTTP API.&lt;/li&gt;&lt;li class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;Редирект по короткой ссылке.&amp;nbsp;&lt;/li&gt;&lt;li class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;Уникальность кодов.&lt;/li&gt;&lt;li class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;Ссылки бессрочные и не изменяются.&lt;/li&gt;&lt;li class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;Идемпотентность создания по ключу клиента.&lt;/li&gt;&lt;/ul&gt;&lt;p class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;margin-top: 0px; margin-bottom: 16px; position: relative; color: rgb(8, 8, 8); font-family: -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe WPC&amp;quot;, &amp;quot;Segoe UI&amp;quot;, system-ui, Ubuntu, &amp;quot;Droid Sans&amp;quot;, sans-serif; font-size: 14px; text-align: start;&quot;&gt;Не требуются: авторизация, удаление ссылок, пользовательские алиасы, истечение срока действия.&lt;/p&gt;" vertex="1">
+                    <mxGeometry height="280" width="490" x="-320" y="1585" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-52" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;h3 class=&quot;code-line&quot; dir=&quot;auto&quot; id=&quot;%D0%BD%D0%B5%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&quot; style=&quot;margin-top: 24px; margin-bottom: 16px; line-height: 1.25; font-size: 1.25em; position: relative; color: rgb(8, 8, 8); font-family: -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe WPC&amp;quot;, &amp;quot;Segoe UI&amp;quot;, system-ui, Ubuntu, &amp;quot;Droid Sans&amp;quot;, sans-serif; text-align: start;&quot;&gt;Нефункциональные требования&lt;/h3&gt;&lt;table class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;border-collapse: collapse; margin-bottom: 0.7em; position: relative; color: rgb(8, 8, 8); font-family: -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe WPC&amp;quot;, &amp;quot;Segoe UI&amp;quot;, system-ui, Ubuntu, &amp;quot;Droid Sans&amp;quot;, sans-serif; font-size: 14px; text-align: start;&quot;&gt;&lt;thead class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;&lt;tr class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;&lt;th class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;text-align: left; border-bottom: 1px solid rgba(0, 0, 0, 0.69); padding: 5px 10px; border-top-color: rgba(0, 0, 0, 0.69); border-right-color: rgba(0, 0, 0, 0.69); border-left-color: rgba(0, 0, 0, 0.69); position: relative;&quot;&gt;Параметр&lt;/th&gt;&lt;th class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;text-align: left; border-bottom: 1px solid rgba(0, 0, 0, 0.69); padding: 5px 10px; border-top-color: rgba(0, 0, 0, 0.69); border-right-color: rgba(0, 0, 0, 0.69); border-left-color: rgba(0, 0, 0, 0.69); position: relative;&quot;&gt;Требование&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;&lt;tr class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;Всего ссылок&lt;/td&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;1 ккк&lt;/td&gt;&lt;/tr&gt;&lt;tr class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;Создание, среднее&lt;/td&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;2000 RPS&lt;/td&gt;&lt;/tr&gt;&lt;tr class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;Создание, пик&lt;/td&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;10 000 RPS&lt;/td&gt;&lt;/tr&gt;&lt;tr class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;Редиректы, среднее&lt;/td&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;100 000 RPS&lt;/td&gt;&lt;/tr&gt;&lt;tr class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;Редиректы, пик&lt;/td&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;500 000 RPS&lt;/td&gt;&lt;/tr&gt;&lt;tr class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;Latency редиректа&lt;/td&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;P95 &amp;lt; 50 мс&lt;/td&gt;&lt;/tr&gt;&lt;tr class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;Доступность&lt;/td&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;99,9%+&lt;/td&gt;&lt;/tr&gt;&lt;tr class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;География&lt;/td&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;Весь мир&lt;/td&gt;&lt;/tr&gt;&lt;tr class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;position: relative;&quot;&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;Распределение нагрузки&lt;/td&gt;&lt;td class=&quot;code-line&quot; dir=&quot;auto&quot; style=&quot;padding: 5px 10px; border-top: 1px solid rgba(0, 0, 0, 0.18); border-right-color: rgba(0, 0, 0, 0.18); border-bottom-color: rgba(0, 0, 0, 0.18); border-left-color: rgba(0, 0, 0, 0.18); position: relative;&quot;&gt;1% ссылок дают 80–90% кликов&lt;br&gt;&lt;br&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" vertex="1">
+                    <mxGeometry height="180" width="500" x="-350" y="1915" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;POST /link {&quot;link&quot;: X} -&amp;gt; {&quot;shortLink&quot;: Y}&lt;/span&gt;&lt;/div&gt;&lt;div&gt;GET /:shortLink -&amp;gt; -H &quot;Location: X&quot;&lt;/div&gt;&lt;div&gt;rXXXXX&lt;/div&gt;&lt;div&gt;jXXXXX&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="90" width="240" x="120" y="1570" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-54" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="DC MSK" vertex="1">
+                    <mxGeometry height="415" width="720" x="430" y="1680" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-61" parent="OAaRwEl1Be_0REwbDnRN-54" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="link" vertex="1">
+                    <mxGeometry height="213.5" width="220" x="450" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-62" parent="OAaRwEl1Be_0REwbDnRN-54" style="rounded=0;whiteSpace=wrap;html=1;" value="Service" vertex="1">
+                    <mxGeometry height="60" width="120" x="130" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-66" edge="1" parent="OAaRwEl1Be_0REwbDnRN-54" source="OAaRwEl1Be_0REwbDnRN-64" style="edgeStyle=none;html=1;" target="OAaRwEl1Be_0REwbDnRN-61">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-70" connectable="0" parent="OAaRwEl1Be_0REwbDnRN-66" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="singleflight" vertex="1">
+                    <mxGeometry relative="1" x="-0.0954" y="3" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-64" parent="OAaRwEl1Be_0REwbDnRN-54" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/Cache_Redis_Product.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.503,0],[1,0.501,0],[0.987,0.218,0],[0.987,0.785,0],[0.013,0.785,0],[0.013,0.218,0]];labelPerimeter=1;" value="TTL: 10m&lt;div&gt;LRU&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="70.25" width="83.64" x="148.18" y="261.63" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-65" edge="1" parent="OAaRwEl1Be_0REwbDnRN-54" source="OAaRwEl1Be_0REwbDnRN-62" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="OAaRwEl1Be_0REwbDnRN-64">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-69" connectable="0" parent="OAaRwEl1Be_0REwbDnRN-65" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="read-&amp;gt;CACHE-&amp;gt;RO" vertex="1">
+                    <mxGeometry relative="1" x="-0.0047" y="4" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-121" edge="1" parent="OAaRwEl1Be_0REwbDnRN-54" source="OAaRwEl1Be_0REwbDnRN-62" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="OAaRwEl1Be_0REwbDnRN-61">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="560" y="100"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-58" edge="1" parent="1" source="OAaRwEl1Be_0REwbDnRN-57" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="OAaRwEl1Be_0REwbDnRN-62">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-122" connectable="0" parent="OAaRwEl1Be_0REwbDnRN-58" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="GET /jXXXXX" vertex="1">
+                    <mxGeometry relative="1" x="-0.1822" y="-2" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-57" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.mobile_client;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="78" width="41" x="199" y="1741" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-89" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="DC TOKYO" vertex="1">
+                    <mxGeometry height="415" width="720" x="415" y="2240" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-90" parent="OAaRwEl1Be_0REwbDnRN-89" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="link" vertex="1">
+                    <mxGeometry height="213.5" width="220" x="450" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-91" parent="OAaRwEl1Be_0REwbDnRN-89" style="rounded=0;whiteSpace=wrap;html=1;" value="Service" vertex="1">
+                    <mxGeometry height="60" width="120" x="130" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-92" edge="1" parent="OAaRwEl1Be_0REwbDnRN-89" source="OAaRwEl1Be_0REwbDnRN-94" style="edgeStyle=none;html=1;" target="OAaRwEl1Be_0REwbDnRN-90">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-93" connectable="0" parent="OAaRwEl1Be_0REwbDnRN-92" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="singleflight" vertex="1">
+                    <mxGeometry relative="1" x="-0.0954" y="3" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-94" parent="OAaRwEl1Be_0REwbDnRN-89" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/Cache_Redis_Product.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.503,0],[1,0.501,0],[0.987,0.218,0],[0.987,0.785,0],[0.013,0.785,0],[0.013,0.218,0]];labelPerimeter=1;" value="TTL: 10m&lt;div&gt;LRU&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="70.25" width="83.64" x="148.18" y="261.63" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-95" edge="1" parent="OAaRwEl1Be_0REwbDnRN-89" source="OAaRwEl1Be_0REwbDnRN-91" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="OAaRwEl1Be_0REwbDnRN-94">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-96" connectable="0" parent="OAaRwEl1Be_0REwbDnRN-95" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="read-&amp;gt;CACHE-&amp;gt;RO" vertex="1">
+                    <mxGeometry relative="1" x="-0.0047" y="4" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-120" edge="1" parent="OAaRwEl1Be_0REwbDnRN-89" source="OAaRwEl1Be_0REwbDnRN-91" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="OAaRwEl1Be_0REwbDnRN-90">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="560" y="100"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-133" edge="1" parent="OAaRwEl1Be_0REwbDnRN-89" source="OAaRwEl1Be_0REwbDnRN-132" style="edgeStyle=none;html=1;" target="OAaRwEl1Be_0REwbDnRN-91">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-132" parent="OAaRwEl1Be_0REwbDnRN-89" style="rounded=0;whiteSpace=wrap;html=1;" value="ALB" vertex="1">
+                    <mxGeometry height="60" width="120" x="-65" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-99" edge="1" parent="1" source="OAaRwEl1Be_0REwbDnRN-100" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="OAaRwEl1Be_0REwbDnRN-132">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OAaRwEl1Be_0REwbDnRN-100" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.mobile_client;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="78" width="41" x="210" y="2301" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
